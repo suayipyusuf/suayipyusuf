@@ -21,5 +21,5 @@ Featured Projects
 
 Contact İnformations
 * GitHub:https://github.com/suayipyusuf
-* LinkedIn:https://www.linkedin.com/in/yusuf-dervis
+* LinkedIn:https://www.linkedin.com/in/yusuf-dervi%C5%9F-927605377/
 * Email:032590082@ogr.uludag.edu.tr
