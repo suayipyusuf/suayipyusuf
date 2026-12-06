@@ -4,12 +4,12 @@ I am a student focused on R&D, embedded systems, algorithm design, and web techn
 
 Interests & Areas of Focus
 * Embedded Systems & Hardware: Microcontrollers, sensor/data acquisition systems, and hardware-software integration
-* R&D & Problem Solving:** Experimental analysis, modeling, algorithm development, and technical prototyping
-* Software & Web Development:** C/C++ fundamentals, JavaScript, HTML, and CSS for interfaces and project showcases
-* Basic Sciences:** Mathematics, physics, and analytical problem-solving
+* R&D & Problem Solving:Experimental analysis, modeling, algorithm development, and technical prototyping
+* Software & Web Development:C/C++ fundamentals, JavaScript, HTML, and CSS for interfaces and project showcases
+* Basic Sciences:Mathematics, physics, and analytical problem-solving
 
 Technologies & Tools
-* C / C++ (Embedded & Algorithms)
+* C / C++ (Embedded and Algorithms)
 * HTML5, CSS3 & JavaScript
 * Git & GitHub
 * VS Code
@@ -17,7 +17,7 @@ Technologies & Tools
 Featured Projects
 * Embedded Systems & Hardware Studies:Microcontroller experiments, sensor readings, and prototype logs.
 * Personal Resume (CV) Website:A personal portfolio and resume page built with HTML and CSS.
-* Algorithms And Course Notes(#):An archive of algorithm designs, flowcharts, and technical study notes.
+* Algorithms And Course Notes:An archive of algorithm designs, flowcharts, and technical study notes.
 
 Contact İnformations
 * GitHub:https://github.com/suayipyusuf
